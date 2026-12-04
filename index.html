@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FarmConnect | Welcome</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 40, 0, 0.30),
+                        rgba(0, 40, 0, 0.30)),
+        url("farm-background.jpeg") center/cover no-repeat fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.94);
+    width: 100%;
+    max-width: 850px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+}
+
+.logo {
+    font-size: 55px;
+}
+
+h1 {
+    color: #237a35;
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.option {
+    background: #ffffff;
+    border: 1px solid #d8e8d8;
+    padding: 30px 20px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #2e7d32;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 13px;
+    background: #27823b;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #19652b;
+}
+
+footer {
+    margin-top: 35px;
+    color: #555;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">🌾</div>
+
+    <h1>Welcome to FarmConnect</h1>
+
+    <p class="subtitle">
+        Connecting Farmers and Customers Directly
+    </p>
+
+    <div class="options">
+
+        <!-- Customer Login -->
+        <div class="option">
+
+            <div class="icon">🛒</div>
+
+            <h2>Customer</h2>
+
+            <p>
+                Explore fresh agricultural products
+                and buy directly from farmers.
+            </p>
+
+            <a href="customer_login.php" class="btn">
+                Customer Login
+            </a>
+
+        </div>
+
+        <!-- Farmer Login -->
+        <div class="option">
+
+            <div class="icon">👨‍🌾</div>
+
+            <h2>Farmer</h2>
+
+            <p>
+                Upload your agricultural products
+                and manage customer orders.
+            </p>
+
+            <a href="login.php" class="btn">
+                Farmer Login
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 FarmConnect | Connecting Farmers and Customers
+    </footer>
+
+</div>
+
+</body>
+</html>
